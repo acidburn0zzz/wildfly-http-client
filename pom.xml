@@ -49,12 +49,12 @@
         <maven.compiler.target>1.8</maven.compiler.target>
         <maven.compiler.source>1.8</maven.compiler.source>
         <!-- Versions -->
-        <version.io.undertow>1.4.14.Final</version.io.undertow>
+        <version.io.undertow>2.4.3.Final</version.io.undertow>
         <version.org.jboss.logging>1.2.0.Final</version.org.jboss.logging>
-        <version.org.junit>4.12</version.org.junit>
+        <version.org.junit>4.13.1</version.org.junit>
         <version.org.jboss.logmanager>1.5.3.Final</version.org.jboss.logmanager>
-        <version.xnio>3.5.0.Final</version.xnio>
-        <version.org.jboss.ejb-client>4.0.0.Final</version.org.jboss.ejb-client>
+        <version.xnio>3.8.14.Final</version.xnio>
+        <version.org.jboss.ejb-client>4.0.39.Final</version.org.jboss.ejb-client>
         <version.javax.ejb.api>1.0.0.Final</version.javax.ejb.api>
         <version.javax.transactions>1.0.2.Final-SNAPSHOT</version.javax.transactions>
         <version.org.wildfly.checkstyle-config>1.0.4.Final</version.org.wildfly.checkstyle-config>
@@ -63,7 +63,7 @@
         <version.org.wildfly.client-config>1.0.0.Final</version.org.wildfly.client-config>
         <version.org.wildfly.common>1.2.0.Final</version.org.wildfly.common>
         <version.org.wildfly.naming.client>1.0.0.Final</version.org.wildfly.naming.client>
-        <version.org.wildfly.elytron>1.1.0.Final</version.org.wildfly.elytron>
+        <version.org.wildfly.elytron>1.15.15.Final</version.org.wildfly.elytron>
         <version.org.wildfly.transaction.client>1.0.0.Final</version.org.wildfly.transaction.client>
     </properties>
 
